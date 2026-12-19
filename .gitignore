@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build outputs (OutDir / IntDir are set in DX12_Bloom.vcxproj)
+bin/
+obj/
+x64/
+Debug/
+Release/
+
+# Screenshots saved with the P key
+screenshots/

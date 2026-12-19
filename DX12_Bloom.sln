@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DX12_Bloom", "DX12_Bloom.vcxproj", "{BB4FD92F-6F68-4C26-96C9-99F0D65ECD37}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB4FD92F-6F68-4C26-96C9-99F0D65ECD37}.Debug|x64.ActiveCfg = Debug|x64
+		{BB4FD92F-6F68-4C26-96C9-99F0D65ECD37}.Debug|x64.Build.0 = Debug|x64
+		{BB4FD92F-6F68-4C26-96C9-99F0D65ECD37}.Release|x64.ActiveCfg = Release|x64
+		{BB4FD92F-6F68-4C26-96C9-99F0D65ECD37}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BE5C013E-2CD8-47D6-8533-98952EB73EBA}
+	EndGlobalSection
+EndGlobal

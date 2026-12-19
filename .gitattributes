@@ -1,0 +1,8 @@
+* text=auto
+
+# Visual Studio project files keep CRLF
+*.sln             text eol=crlf
+*.vcxproj         text eol=crlf
+*.vcxproj.filters text eol=crlf
+
+*.png binary
